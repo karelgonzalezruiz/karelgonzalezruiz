@@ -2,7 +2,7 @@
 
 Computer Engineering student in Guayaquil, Ecuador. I build backend systems, data pipelines and web apps, and I'm looking for a remote software role with a U.S. team (I work in UTC-5).
 
-[🌐 Portfolio](https://karelgonzalezruiz.github.io/) · [Email](mailto:karelg2006@gmail.com)
+[🌐 Portfolio](https://karelgonzalezruiz.github.io/) · [LinkedIn](https://www.linkedin.com/in/karel-lazaro-gonzalez-ruiz-275539367/) · [Email](mailto:karelg2006@gmail.com)
 
 ## Highlights
 
@@ -13,7 +13,7 @@ Computer Engineering student in Guayaquil, Ecuador. I build backend systems, dat
   - Took algorithms in client systems from O(n²) to O(n log n).
 - **AWS Academy Graduate ×4:** Cloud Architecting, Cloud Developing, Data Engineering, Cloud Web Application Builder.
 - **GPA 93.33/100** at Universidad Espíritu Santo (UEES). I graduate in April 2028.
-- **Currently building:** KADI, an early warning system for dengue and leptospirosis outbreaks.
+- **Currently building:** something great.
 
 ## Projects
 
