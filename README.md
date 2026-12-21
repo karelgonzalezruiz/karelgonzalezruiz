@@ -2,7 +2,7 @@
 
 Computer Engineering student in Guayaquil, Ecuador. I build backend systems, data pipelines and web apps, and I'm looking for a remote software role with a U.S. team (I work in UTC-5).
 
-[🌐 Portfolio](https://karelgonzalezruiz.github.io/) · [LinkedIn](https://www.linkedin.com/in/karel-lazaro-gonzalez-ruiz-275539367/) · [Email](mailto:karelg2006@gmail.com)
+[🌐 Portfolio](https://karelgonzalezruiz.github.io/) · [LinkedIn](https://www.linkedin.com/in/karel-lazaro-gonzalez-ruiz-275539367/) · [Email](mailto:karelgonzalez@uees.edu.ec)
 
 ## Highlights
 
